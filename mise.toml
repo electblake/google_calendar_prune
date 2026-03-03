@@ -1,0 +1,4 @@
+[tools]
+gam = { version = "latest", exe = "gam" }
+powershell = "7"
+python = "3.12"
