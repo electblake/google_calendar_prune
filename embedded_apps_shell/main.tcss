@@ -1,0 +1,135 @@
+Screen {
+    layout: vertical;
+}
+
+#shell {
+    layout: vertical;
+    height: 1fr;
+}
+
+#shell-title {
+    text-style: bold;
+    padding: 0 2;
+    margin: 0 2;
+    border: round $panel;
+    color: $accent;
+}
+
+#main-tabs {
+    height: 1fr;
+    margin: 0 2 1 2;
+}
+
+#main-tabs ContentSwitcher {
+    height: 1fr;
+}
+
+.page {
+    layout: vertical;
+    height: 1fr;
+    border: round $panel;
+    padding: 1;
+}
+
+.page-body {
+    height: 1fr;
+}
+
+.left-rail {
+    width: 30;
+    min-width: 26;
+    border: round $primary 45%;
+    padding: 1;
+    margin-right: 1;
+}
+
+.center-pane {
+    layout: vertical;
+    width: 1fr;
+    border: round $panel;
+    padding: 1;
+}
+
+.page-description {
+    color: $text-muted;
+    margin-bottom: 1;
+}
+
+.page-tabs {
+    height: 1fr;
+}
+
+.page-tabs ContentSwitcher {
+    height: 1fr;
+}
+
+.settings-pane {
+    height: 1fr;
+    border: round $panel;
+    padding: 1;
+}
+
+.settings-tabs {
+    height: 1fr;
+}
+
+.settings-tabs ContentSwitcher {
+    height: 1fr;
+}
+
+.settings-scroll {
+    height: 1fr;
+}
+
+.form-row {
+    height: auto;
+    margin-bottom: 1;
+}
+
+.field-label {
+    width: 34;
+    color: $text-muted;
+    padding-top: 1;
+}
+
+.form-row Input,
+.form-row Select {
+    width: 1fr;
+}
+
+.settings-actions {
+    height: auto;
+    margin-top: 1;
+}
+
+.settings-actions Button {
+    margin-right: 1;
+}
+
+TabPane {
+    height: 1fr;
+    padding: 1;
+}
+
+.slot-row {
+    height: 1fr;
+}
+
+.embed-slot {
+    width: 1fr;
+    height: 1fr;
+    border: round $accent 60%;
+    background: $boost;
+    text-align: center;
+    content-align: center middle;
+    padding: 1 2;
+    margin-right: 1;
+}
+
+.slot-row .embed-slot:last-child {
+    margin-right: 0;
+}
+
+.muted {
+    color: $text-muted;
+}

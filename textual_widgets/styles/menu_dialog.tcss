@@ -1,0 +1,66 @@
+/* Reusable styles for textual_widgets.Menu + textual_widgets.Dialog */
+
+Menu {
+    display: none;
+    layer: overlay;
+    width: 30;
+    height: 100%;
+    border: none;
+    background: $panel;
+}
+
+/* When this class is set on the app, menu becomes visible. */
+.-show-menu Menu {
+    display: block;
+}
+
+Menu > .menu--key-style {
+    text-style: bold;
+    color: $secondary;
+}
+
+Menu > .menu--style {
+    color: $text;
+}
+
+Menu > .menu--key-description-style {
+    color: $text;
+}
+
+Dialog {
+    display: none;
+    layer: overlay;
+    width: auto;
+    border: round $primary;
+    box-sizing: border-box;
+    background: $boost;
+}
+
+/* When this class is set on the app, dialog becomes visible. */
+.-show-dialog Dialog {
+    display: block;
+}
+
+Dialog Container {
+    width: auto;
+    height: auto;
+    padding: 1 2;
+}
+
+#dialog_question {
+    text-style: bold;
+    width: 100%;
+    height: auto;
+    content-align: center middle;
+    margin: 0 0 1 0;
+}
+
+.dialog_buttons {
+    align: center middle;
+    height: auto;
+    width: auto;
+}
+
+Dialog Button {
+    margin: 0 2;
+}
